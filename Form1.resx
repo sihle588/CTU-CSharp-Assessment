@@ -1,0 +1,71 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace HomeAffairsDigitalIdentityProcessor
+{
+    public partial class Form1 : Form
+    {
+        public Form1()
+        {
+            InitializeComponent();
+        }
+
+        private void lblTitle_Click(object sender, EventArgs e)
+        {
+
+        }
+        private void btnValidate_Click(object sender, EventArgs e)
+        {
+            CitizenProfile profile = new CitizenProfile(
+                txtName.Text,
+                txtID.Text,
+                cmbCitizenship.Text
+            );
+
+            txtProfileResult.Text = profile.ValidateID();
+        }
+
+        private void btnGenerate_Click(object sender, EventArgs e)
+        {
+            CitizenProfile profile = new CitizenProfile(
+                txtName.Text,
+                txtID.Text,
+                cmbCitizenship.Text
+            );
+
+            txtProfileResult.Text =
+                "==== DIGITAL CITIZEN SUMMARY ====\n" +
+                "Name: " + profile.FullName + "\n" +
+                "ID Number: " + profile.IDNumber + "\n" +
+                "Age: " + profile.Age + "\n" +
+                "Citizenship: " + profile.CitizenshipStatus + "\n" +
+                "Validation: " + profile.ValidateID() + "\n" +
+                "Processed at: Home Affairs Digital Desk\n" +
+                "Timestamp: " + DateTime.Now;
+        
+    }
+
+        private void pictureBox1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void txtResults_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void txtValidationResult_TextChanged(object sender, EventArgs e)
+        {
+            
+        }
+
+    }
+}

@@ -1,0 +1,195 @@
+﻿namespace HomeAffairsDigitalIdentityProcessor
+{
+    partial class Form1
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            System.Windows.Forms.Label lblName;
+            this.lblID = new System.Windows.Forms.Label();
+            this.lblCitizen = new System.Windows.Forms.Label();
+            this.lblTitle = new System.Windows.Forms.Label();
+            this.txtName = new System.Windows.Forms.TextBox();
+            this.txtID = new System.Windows.Forms.TextBox();
+            this.cmbCitizenship = new System.Windows.Forms.ComboBox();
+            this.btnValidate = new System.Windows.Forms.Button();
+            this.btnGenerate = new System.Windows.Forms.Button();
+            this.txtProfileResult = new System.Windows.Forms.TextBox();
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            lblName = new System.Windows.Forms.Label();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
+            this.SuspendLayout();
+            // 
+            // lblName
+            // 
+            lblName.AutoSize = true;
+            lblName.Location = new System.Drawing.Point(381, 79);
+            lblName.Name = "lblName";
+            lblName.Size = new System.Drawing.Size(89, 13);
+            lblName.TabIndex = 0;
+            lblName.Text = "Enter your Name:";
+            // 
+            // lblID
+            // 
+            this.lblID.AutoSize = true;
+            this.lblID.Location = new System.Drawing.Point(381, 121);
+            this.lblID.Name = "lblID";
+            this.lblID.Size = new System.Drawing.Size(72, 13);
+            this.lblID.TabIndex = 1;
+            this.lblID.Text = "Enter your ID:";
+            // 
+            // lblCitizen
+            // 
+            this.lblCitizen.AutoSize = true;
+            this.lblCitizen.Location = new System.Drawing.Point(381, 164);
+            this.lblCitizen.Name = "lblCitizen";
+            this.lblCitizen.Size = new System.Drawing.Size(103, 13);
+            this.lblCitizen.TabIndex = 2;
+            this.lblCitizen.Text = "Choose your Citizen:";
+            // 
+            // lblTitle
+            // 
+            this.lblTitle.AutoSize = true;
+            this.lblTitle.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblTitle.ForeColor = System.Drawing.Color.Green;
+            this.lblTitle.Location = new System.Drawing.Point(310, -1);
+            this.lblTitle.Name = "lblTitle";
+            this.lblTitle.Size = new System.Drawing.Size(320, 20);
+            this.lblTitle.TabIndex = 3;
+            this.lblTitle.Text = "Home Affairs Digital Identity Processor";
+            this.lblTitle.Click += new System.EventHandler(this.lblTitle_Click);
+            // 
+            // txtName
+            // 
+            this.txtName.Location = new System.Drawing.Point(509, 79);
+            this.txtName.Name = "txtName";
+            this.txtName.Size = new System.Drawing.Size(100, 20);
+            this.txtName.TabIndex = 4;
+            // 
+            // txtID
+            // 
+            this.txtID.Location = new System.Drawing.Point(509, 121);
+            this.txtID.Name = "txtID";
+            this.txtID.Size = new System.Drawing.Size(100, 20);
+            this.txtID.TabIndex = 5;
+            // 
+            // cmbCitizenship
+            // 
+            this.cmbCitizenship.FormattingEnabled = true;
+            this.cmbCitizenship.Items.AddRange(new object[] {
+            "Citizen",
+            "",
+            "Permanent Resident",
+            "",
+            "Visitor"});
+            this.cmbCitizenship.Location = new System.Drawing.Point(509, 164);
+            this.cmbCitizenship.Name = "cmbCitizenship";
+            this.cmbCitizenship.Size = new System.Drawing.Size(121, 21);
+            this.cmbCitizenship.TabIndex = 6;
+            // 
+            // btnValidate
+            // 
+            this.btnValidate.BackColor = System.Drawing.Color.Green;
+            this.btnValidate.Location = new System.Drawing.Point(395, 212);
+            this.btnValidate.Name = "btnValidate";
+            this.btnValidate.Size = new System.Drawing.Size(75, 23);
+            this.btnValidate.TabIndex = 7;
+            this.btnValidate.Text = "Validate ID";
+            this.btnValidate.UseVisualStyleBackColor = false;
+            this.btnValidate.Click += new System.EventHandler(this.btnValidate_Click);
+            // 
+            // btnGenerate
+            // 
+            this.btnGenerate.BackColor = System.Drawing.Color.Green;
+            this.btnGenerate.Location = new System.Drawing.Point(395, 392);
+            this.btnGenerate.Name = "btnGenerate";
+            this.btnGenerate.Size = new System.Drawing.Size(75, 23);
+            this.btnGenerate.TabIndex = 8;
+            this.btnGenerate.Text = "Generate Profile";
+            this.btnGenerate.UseVisualStyleBackColor = false;
+            this.btnGenerate.Click += new System.EventHandler(this.btnGenerate_Click);
+            // 
+            // txtProfileResult
+            // 
+            this.txtProfileResult.Location = new System.Drawing.Point(395, 249);
+            this.txtProfileResult.Multiline = true;
+            this.txtProfileResult.Name = "txtProfileResult";
+            this.txtProfileResult.ReadOnly = true;
+            this.txtProfileResult.ScrollBars = System.Windows.Forms.ScrollBars.Vertical;
+            this.txtProfileResult.Size = new System.Drawing.Size(155, 126);
+            this.txtProfileResult.TabIndex = 9;
+            this.txtProfileResult.TextChanged += new System.EventHandler(this.txtResults_TextChanged);
+            // 
+            // pictureBox1
+            // 
+            this.pictureBox1.Image = global::HomeAffairsDigitalIdentityProcessor.Properties.Resources.Screenshot_2026_04_28_151256;
+            this.pictureBox1.Location = new System.Drawing.Point(12, 22);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(350, 428);
+            this.pictureBox1.TabIndex = 10;
+            this.pictureBox1.TabStop = false;
+            this.pictureBox1.Click += new System.EventHandler(this.pictureBox1_Click);
+            // 
+            // Form1
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.Color.LightSalmon;
+            this.ClientSize = new System.Drawing.Size(857, 459);
+            this.Controls.Add(this.pictureBox1);
+            this.Controls.Add(this.txtProfileResult);
+            this.Controls.Add(this.btnGenerate);
+            this.Controls.Add(this.btnValidate);
+            this.Controls.Add(this.cmbCitizenship);
+            this.Controls.Add(this.txtID);
+            this.Controls.Add(this.txtName);
+            this.Controls.Add(this.lblTitle);
+            this.Controls.Add(this.lblCitizen);
+            this.Controls.Add(this.lblID);
+            this.Controls.Add(lblName);
+            this.Name = "Form1";
+            this.Text = "Form1";
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
+            this.ResumeLayout(false);
+            this.PerformLayout();
+
+        }
+
+        #endregion
+
+        private System.Windows.Forms.Label lblID;
+        private System.Windows.Forms.Label lblCitizen;
+        private System.Windows.Forms.Label lblTitle;
+        private System.Windows.Forms.TextBox txtName;
+        private System.Windows.Forms.TextBox txtID;
+        private System.Windows.Forms.ComboBox cmbCitizenship;
+        private System.Windows.Forms.Button btnValidate;
+        private System.Windows.Forms.Button btnGenerate;
+        private System.Windows.Forms.TextBox txtProfileResult;
+        private System.Windows.Forms.PictureBox pictureBox1;
+    }
+}
+
